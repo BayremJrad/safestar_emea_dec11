@@ -1,0 +1,26 @@
+# Use this workspace to collaborate
+workspace:
+  id: cdf32b4e-3310-4523-8c45-f9f28131fa52
+resourceNameMappings:
+  specs:
+    - ../postman/specs/SafeStar_Spec.yaml: SafeStar_Spec.yaml
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/SafeStar Service API: 60795930-05e1f5af-023f-4626-bcfa-b3b1947f534d
+    ../postman/collections/SafeStar Service Testing: 60795930-db6a805d-8a97-4ede-8911-8a5949fe3c61
+  environments:
+    ../postman/environments/Local.environment.yaml: 60795930-76859ef5-4d6d-4b9e-827a-e8245ed80df8
+    ../postman/environments/Prod.environment.yaml: 60795930-2df8c5a7-e6ce-4ee3-a804-59eb2fb79c83
+    ../postman/environments/Test.environment.yaml: 60795930-f747897d-183c-41d9-b6e1-4670a9b02f71
+  specs:
+    ../postman/specs/SafeStar_Spec.yaml: da813c14-5a39-45c9-9741-a0d1a226dca8
+  globals:
+    ../postman/globals/workspace.globals.yaml: b19e1916-1f9c-4b18-8679-9d149143a125
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
